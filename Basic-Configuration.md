@@ -66,7 +66,7 @@ Example SRBMiner pools.txt to connect to the UserBittube user in the proxy:
     ]
 }
 ```
-Example Pools array in XMRig miner config to connect to the UserBittube user with a custom difficulty override.
+Example Pools array in XMRig miner config to connect to the UserBittube user with a **custom difficulty override**.
 ```
     "pools": [
         {
