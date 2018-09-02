@@ -53,8 +53,11 @@ Users defined in the `config.json` under `pools` object  contain information on 
 
 ## Miner Basics
 The proxy may run on the mining computer or any other computer that your miners can connect to. You have to point the proxy as if it is a normal pool, with the miner port you have defined in the config file.
+
 **Tip**: You can still use backup pools in your miner's pool settings in case there's a problem with the proxy.
+
 **Tip**: If you have defined a static difficulty in proxy configuration, you can override that difficulty setting by adding it at the end of the username with a `.` or `+` in the middle.
+
 Example SRBMiner pools.txt to connect to the UserBittube user in the proxy:
 ```
 {
@@ -77,4 +80,5 @@ Example Pools array in XMRig miner config to connect to the UserBittube user wit
 
 ## Further Questions
 Support: <hesido@yahoo.com>
+
 Contact me at the support mail or at [hesido.com contact page](http://www.hesido.com/base.php?page=general&sub=contact) **if you want to sponsor a feature**.
