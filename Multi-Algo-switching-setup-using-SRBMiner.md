@@ -38,34 +38,34 @@ Crypronote switching relay proxy, along with **same algo coin swithching** *on a
 Here are the resulting configuration texts for your copy/paste pleasure. **These are only the relevant parts, do not replace the whole file.**
 ### config.json (Cryptonote switching relay proxy)
 ```
-		"multialgo": [
-		{
-                "symbol":"BitTubeOfficial",
-				"algo":"cn-heavy/tube",
-				"hashrate":8000,
-                "name":"youraddress.customdifficulty",
-                "host":"mining.bit.tube",
-                "port":"17777",
-                "url":"https://mining.bit.tube/",
-                "api":"https://mining.bit.tube/api/",
-                "ticker": {
-                    "marketname": "btc-tube"
-                    }
-		},
-		{
-				"symbol":"Haven",
-				"algo": "cn-heavy/xhv",
-				"hashrate":8300,
-				"name": "youraddress.customdifficulty",
-				"host":"haven.ingest.cryptoknight.cc",
-				"port":"5831",
-				"url":"https://cryptoknight.cc/haven/",
-                "api":"https://cryptoknight.cc/rpc/haven/",
-				"ticker": {
-					"marketname":"btc-xhv"
-				}
-		}
-		]
+   "multialgo": [
+   {
+       "symbol":"BitTubeOfficial",
+       "algo":"cn-heavy/tube",
+       "hashrate":8000,
+       "name":"youraddress.customdifficulty",
+       "host":"mining.bit.tube",
+       "port":"17777",
+       "url":"https://mining.bit.tube/",
+       "api":"https://mining.bit.tube/api/",
+       "ticker": {
+           "marketname": "btc-tube"
+          }
+       },
+       {
+	"symbol":"Haven",
+	"algo": "cn-heavy/xhv",
+	"hashrate":8300,
+	"name": "youraddress.customdifficulty",
+	"host":"haven.ingest.cryptoknight.cc",
+	"port":"5831",
+	"url":"https://cryptoknight.cc/haven/",
+        "api":"https://cryptoknight.cc/rpc/haven/",
+	"ticker": {
+	    "marketname":"btc-xhv"
+	 }
+   }
+   ]
 ```
 ### pools-algoswitch.txt (SRBMiner)
 ```
