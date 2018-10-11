@@ -85,7 +85,8 @@ uration of the proxy. Your specific coin name may not be listed here, but if you
 |Algo Name      |  Example Coin(s)  | Notes |
 |---------------|-------------------|-------|
 |cryptonight/0	       | MoneroClassic| Original Cryptonight -ASIC friendly, Monero PoW|
-|cryptonight/1         | Monero | Also known as monero7 and CryptoNightV7 |
+|cryptonight/1         | Monero V7 | Also known as monero7 and CryptoNightV7 |
+|cryptonight/2         | Monero V8 | Also known as monero7 and CryptoNightV7 |
 |cryptonight/xtl       | Stellite ||
 |cryptonight/msr       | Masari | Also known as CN-fast |
 |cryptonight/xao       | Alloy ||
