@@ -1,9 +1,9 @@
 # Configuring the CryptoNote Switching Relay Proxy
 ***
 ## Starting
-1. Install node.js (version >=8) and clone the repository to your local computer.
-    * [Windows Installation Guide for pre-fork version by Seb](https://github.com/sebseb7/cryptonote-proxy/wiki/Installation-guide-for-cryptonote-proxy) should help.
-1. Rename `config.json_commented` or `config.json_example` to `config.json`.
+1. Clone this repository from [Proxy Github Page](https://github.com/hesido/cryptonote-switching-relay-proxy).
+1. Install [node.js](https://nodejs.org/en/).
+1. In the repository directory, rename `config.json_commented` or `config.json_example` to `config.json`.
 1. Using a [text editor](https://notepad-plus-plus.org/download/), or perhaps an [online json editor](https://jsoneditoronline.org/) edit the config as needed.
     * The linked online editor also allows you to fix common json mistakes which causes failure to start the proxy.
     * You can also reformat the json for easy reading.
