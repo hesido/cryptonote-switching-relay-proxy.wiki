@@ -87,16 +87,26 @@ uration of the proxy. Your specific coin name may not be listed here, but if you
 |cryptonight/0	       | MoneroClassic| Original Cryptonight -ASIC friendly, Monero PoW|
 |cryptonight/1         | Monero V7 | Also known as monero7 and CryptoNightV7 |
 |cryptonight/2         | Monero V8 | Latest Monero Algo |
-|cryptonight/xtl       | Stellite ||
-|cryptonight/msr       | Masari | Also known as CN-fast |
+|cryptonight/xtl       | N/A | Stellite's old algo|
+|cryptonight/msr       | N/A | Masari's old algo, also known as CN-fast |
 |cryptonight/xao       | Alloy ||
 |cryptonight/rto       | Arto ||
 |cryptonight-lite/0    | N/A | Original/old CryptoNight-Lite |
 |cryptonight-lite/1    | Aeon ||
 |cryptonight-lite/ipbc | N/A | Old Bittube Algo, no longer in use |
-|cryptonight-heavy     | Loki / Ryo ||
+|cryptonight-heavy     | Loki ||
 |cryptonight-heavy/xhv | Haven / ItaloCoin ||
 |cryptonight-heavy/tube| Bittube / IPBC||
 |cryptonight/b2n       | B2N ||
 |cryptonight/mkt       | MarketCash ||
 |cryptonight/mox       | Red ||
+|cryptonight/dark		|Dark|		|    
+|cryptonight/fest		|Festival|	|   
+|cryptonight/xwp		|Awap|		|
+|cryptonight/upx		|Upx|		|           
+|cryptonight/hyc		|Hycon|		|
+|cryptonight/xtlv9		|Stellite| Latest Stellite Algo (stellitev8)	|   
+|cryptonight/web		|Webchain|	|      
+|cryptonight-pico/trtl		|Turtle|	|
+|cryptonight/fast2		|Masari|		|          
+|cryptonight/gpu		|Ryo| |      
